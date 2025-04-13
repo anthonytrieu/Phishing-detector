@@ -18,7 +18,7 @@ Alternate Hypothesis: A machine learning model CAN properly distinguish between 
 ### Prerequisites
 - Python 3.10+
 - Jupyter Notebook or JupyterLab
-- Phishing email (make this a hyperlink) https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset : Our downloaded files from the kaggle contest.
+- Phishing email https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset : Our downloaded files from the kaggle contest.
 - Necessary in running 353.ipynb.
 - CEAS_08.csv, Nigerian_Fraud.csv, Enron.csv, Ling.csv, Nazario.csv, SpamAssasin.csv
 
@@ -42,7 +42,7 @@ Anthony Trieu - ata99@sfu.ca/ Put github hyperlink
 
 ### Acknowledgements
 - README template adapated from https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
-- Email data from kaggle (https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset) <- Make into hyperlink
+- Email data from kaggle (https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset) 
 
 
 
