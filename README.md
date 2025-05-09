@@ -37,8 +37,8 @@ Run the cells sequentially to execute the code from data preparation to model ev
 Make sure all necessary files are in place before running the notebook.
 
 ### Authors
-Sean Yoon - shy13@sfu.ca/ Put github hyperlink
-Anthony Trieu - ata99@sfu.ca/ Put github hyperlink
+Sean Yoon - shy13@sfu.ca
+Anthony Trieu - ata99@sfu.ca
 
 ### Acknowledgements
 - README template adapated from https://gist.github.com/PurpleBooth/109311bb0361f32d87a2
