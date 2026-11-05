@@ -1,4 +1,12 @@
-### Phishing Email Dectection with Machine Learning
+### Phishing Email Detection with Machine Learning
+
+## Results
+
+- Random Forest classifier trained on 46,527 emails (54.7% phishing / 45.3% legitimate)
+- ~98% accuracy, precision, recall and F1, with 0.99 AUC, using 7-fold cross-validation
+- Features: TF-IDF text features plus engineered features (email body length, sender domain encoding, URL count/extraction)
+- Stack: Python, scikit-learn, pandas, nltk, LightGBM
+
 This repository is the final project for Simon Fraser University's CMPT 353: Computational Data Science (Fall 2025) by Sean Yoon and Anthony Trieu
 
 The aim of our project is to use the data from an ongoing Kaggle contest to determine:
